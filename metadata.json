@@ -1,0 +1,5 @@
+{
+  "name": "表情包切割工具",
+  "description": "A professional tool to automatically slice grid-based images (4x6 meme collections) into individual files for download.",
+  "requestFramePermissions": []
+}
